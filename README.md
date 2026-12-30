@@ -49,3 +49,4 @@ Core files:
 2. Add a Cloud Run checkout API that validates cart lines and creates a Stripe Checkout Session.
 3. Add Firestore product, inventory, order, and admin workflows.
 4. Add Firebase Hosting config and redirect mapping before launch.
+
